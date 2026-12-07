@@ -1,2 +1,39 @@
 
 /* Your CSS Code here. */
+.container {
+  border: 5px solid rgb(4, 255, 4);
+  background-color: rgb(41, 0, 0);
+}
+
+.row {
+  height: 200px;
+  border: 5px solid rgb(255, 188, 188);
+}
+
+.row > div {
+  border: 2px dotted rgb(38, 38, 43);
+}
+
+.row:nth-child(1) > div:nth-child(1) {
+  background-color: teal;
+}
+
+.row:nth-child(1) > div:nth-child(2) {
+  background-color: thistle;
+}
+
+.row:nth-child(2) > div:nth-child(1) {
+  background-color: tomato;
+}
+
+.row:nth-child(2) > div:nth-child(2) {
+  background-color: turquoise;
+}
+
+.row:nth-child(3) > div:nth-child(1) {
+  background-color: violet;
+}
+
+.row:nth-child(3) > div:nth-child(2) {
+  background-color: yellowgreen;
+}
